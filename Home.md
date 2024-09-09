@@ -79,7 +79,3 @@ sudo ./script-name.sh
 ## Conclusion
 
 Following these steps will help you run scripts from the `ubuntu_scripts` repository efficiently. If you encounter any issues or require further assistance, please consider opening an issue in the repository's issue tracker.
-
----
-
-Ensure that this wiki page is available in your repository's wiki section or as a `README` update. Customize the guide according to the specific scripts and requirements of your repository to better assist users.
